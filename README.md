@@ -4,7 +4,13 @@ A dark-mode sports betting intelligence dashboard with an HUD / sci-fi aesthetic
 Pick a sport → browse today's slate → drill into a game for deep analysis across
 matchup, form, roster, and sport-specific modeling tabs.
 
-**MLB · NBA · WNBA · NFL · NHL · NCAAB**
+**MLB · NBA · WNBA · NFL · NHL** · NCAAB is marked coming soon in the live interface.
+
+[Open PlayIQ](https://sports-data-visualization.vercel.app/) · [Code map](docs/code-map.md) · [MLB live guide](docs/mlb-live.md) · [NFL live guide](docs/nfl-live.md)
+
+![PlayIQ sport-selection interface, captured from the actual application](https://raw.githubusercontent.com/ch4ngs4n1ty/My-Personal-Portfolio/main/public/images/playiq-screenshot.png)
+
+*Existing application screenshot from the portfolio; live data and visual details can change.*
 
 ---
 
@@ -21,8 +27,8 @@ matchup, form, roster, and sport-specific modeling tabs.
 - **MLB Live** — compact scoreboard, bases, current matchup, measured pitch locations,
   play feed and player stats. Live indicators cover moneylines, run lines, totals,
   and approximate hitter-hit projections. Click an indicator to follow its original
-  line with a changing probability and trend. No slips, paper trading or wager
-  submission in the live experience ([workflow](docs/mlb-live.md)).
+  line with a changing probability and trend. The repository also contains simulated-slip UI; it does not submit real wagers.
+  See the live-feed notes ([workflow](docs/mlb-live.md)).
 - **NBA / WNBA** — Edge Finder with a per-player threshold projection model,
   lineups (WNBA gets a 3D court view), and defense-vs-position.
 - **NFL** — season offense/defense matchup board, with weekly-slate handling so
